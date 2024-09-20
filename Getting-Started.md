@@ -11,3 +11,7 @@ ansible [core 2.14.2]
   jinja version = 3.1.2
   libyaml = True
 ```
+The requirements.txt and requirements.yml files should pull in any dependencies that you need.
+
+We are pulling collections from:
+https://console.redhat.com/api/automation-hub/content/published/
