@@ -37,7 +37,7 @@ Carefully review the settings. Of each file. You can use the run_role.yml, run_r
 
 ### Give me the details, I can take it!
 
-For the rest of the wiki we will explore the remainder of the configuration in detail. And talk a lot about Satellite what it does and why we want it to do it.
+For the rest of the wiki we will explore the remainder of the configuration in detail. And talk a lot about Satellite what it does and why we want it to do it. So Click Next.
 
 ***
 
