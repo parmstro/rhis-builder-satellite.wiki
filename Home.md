@@ -1,5 +1,24 @@
-Welcome to the rhis-builder-satellite wiki!
+# Start Here
 
-This is the experimental stuff. We try out ideas here. The code here ends up in other projects. It all comes together at the [Red Hat community of practice github](https://github.com/redhat-cop). 
+### Helping out
 
-[Get Started Here](https://github.com/parmstro/rhis-builder-satellite/wiki/Getting-Started)
+A quick note. I know that most of you have experience with these things, but we also work with people with less experience. So, please bear with us if a lot of items that you know are spelled out. If you have any comments, tips, tricks or suggestions to add to the documentation, wiki or README.md file, PRs are greatly appreciated. Let's share the wealth! And absolutely contribute code!
+
+If you haven't been there yet, please visit the [rhis-builder-provisioner wiki](https://github.com/parmstro/rhis-builder-provisioner/wiki) first
+
+***
+
+This is one of the big pieces in the Red Hat Infrastructure Standard and arguably the configuration requiring the most attention. Satellite deployment can be as complicated as - well, deploying an orbital Satellite (or several). We are going to make it a repeatable process here.
+
+If you have been following along, we started with:
+* [rhis-builder-provisioner](https://github.com/parmstro/rhis-builder-provisioner) - Create a provisioning server
+* [rhis-builder-baremetal-init](https://github.com/parmstro/rhis-builder-baremetal-init) - Create our bootstrap nodes
+* [rhis-builder-baremetal-idm](https://github.com/parmstro/rhis-builder-idm) - Turn the first node into an IdM Primary
+
+Now we are turning the second node into a Satellite Primary. The primary will help us build out all the rest of the environment, no matter where it needs to be, baremetal, hypervisor, container or cloud.
+
+***
+
+### I'm in a hurry and I have done this before
+
+You are an old hand at this. You know Satellite deeply, and have done lots of ansible. OK. Start with the rhis-builder-vault_SAMPLE.yml file and set up your ansible secrets.
