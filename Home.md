@@ -21,4 +21,24 @@ Now we are turning the second node into a Satellite Primary. The primary will he
 
 ### I'm in a hurry and I have done this before
 
-You are an old hand at this. You know Satellite deeply, and have done lots of ansible. OK. Start with the rhis-builder-vault_SAMPLE.yml file and set up your ansible secrets.
+You are an old hand at this. You know Satellite deeply, have your Red Hat account information, subscriptions, etc.. and have done lots of ansible. OK. 
+
+*Fork it. Clone it.* ***Configure it...***
+
+#### Configuration
+
+Start with the rhis-builder-vault_SAMPLE.yml file and set up your ansible secrets.
+
+Then examine all the files in the host_vars/satellite.example.ca directory. These contain the sample configurations for an RHIS deployment for EXAMPLE.CA. Create a folder for the FQDN of your Satellite Primary and copy all the files from the satellite.example.ca directory into your new satellite directory. 
+
+Carefully review the settings. Of each file. You can use the run_role.yml, run_role_task.yml and run_task.yml files to quickly test configurations independently. The main.yml file gives the ***necessary*** order in which task need to be done. In order to create certain objects in Satellite efficiently, dependent objects need to exist. Going out of the order will slow you down. As you know, you don't have to implement everything, so feel free to delete the configurations that you don't need. 
+
+***
+
+### Give me the details, I can take it!
+
+For the rest of the wiki we will explore the remainder of the configuration in detail. And talk a lot about Satellite what it does and why we want it to do it.
+
+***
+**Next [1. Prerequisites and Configuring Variables](https://github.com/parmstro/rhis-builder-satellite/wiki/2.-Prerequisites-and-Configuring-Variables)
+
