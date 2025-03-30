@@ -40,5 +40,6 @@ Carefully review the settings. Of each file. You can use the run_role.yml, run_r
 For the rest of the wiki we will explore the remainder of the configuration in detail. And talk a lot about Satellite what it does and why we want it to do it.
 
 ***
-**Next [1. Prerequisites and Configuring Variables](https://github.com/parmstro/rhis-builder-satellite/wiki/2.-Prerequisites-and-Configuring-Variables)
+
+**Next:** **[2. Prerequisites and Configuring Variables](https://github.com/parmstro/rhis-builder-satellite/wiki/2.-Prerequisites-and-Configuring-Variables)**
 
