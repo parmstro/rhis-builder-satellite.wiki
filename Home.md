@@ -41,5 +41,4 @@ For the rest of the wiki we will explore the remainder of the configuration in d
 
 ***
 
-**Next:** **[2. Prerequisites and Configuring Variables](https://github.com/parmstro/rhis-builder-satellite/wiki/2.-Prerequisites-and-Configuring-Variables)**
-
+**Next:** **[2. What rhis-builder-satellite does and does not do.](https://github.com/parmstro/rhis-builder-satellite/wiki/2.-What-rhis%E2%80%90builder%E2%80%90satellite-does-and-does-not-do)**
