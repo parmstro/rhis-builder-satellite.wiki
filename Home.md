@@ -25,6 +25,12 @@ You are an old hand at this. You know Satellite deeply, have your Red Hat accoun
 
 *Fork it. Clone it.* ***Configure it...***
 
+Note: As part of this build we are creating compute resources that access hypervisor platforms like KVM, HyperV, VMware and cloud platforms. Each of them will have their own requirements for service accounts or access tokens that you need to configure as part of the yaml definitions for your environment. Please note any of the compute resource specific requirement for permissions to build systems against your target environment. Requirements for the various compute resource types can be found in the documentation or in the Red Hat Knowledge Base: 
+  - [VMware](https://access.redhat.com/solutions/1339483)
+  - [Azure](https://docs.redhat.com/en/documentation/red_hat_satellite/6.16/html/provisioning_hosts/provisioning_cloud_instances_on_microsoft_azure_resource_manager_azure-provisioning)
+  - [AWS](https://docs.redhat.com/en/documentation/red_hat_satellite/6.16/html/provisioning_hosts/provisioning_cloud_instances_in_amazon_ec2_ec2-provisioning#Adding_an_Amazon_EC2_Connection_to_Server_ec2-provisioning) 
+  - [Google](https://docs.redhat.com/en/documentation/red_hat_satellite/6.16/html/provisioning_hosts/provisioning_cloud_instances_on_google_compute_engine_gce-provisioning)
+
 #### Configuration
 
 Start with the rhis-builder-vault_SAMPLE.yml file and set up your ansible secrets.
